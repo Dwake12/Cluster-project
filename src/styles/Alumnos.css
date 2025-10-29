@@ -1,0 +1,42 @@
+/* Estilos para el componente Alumnos */
+
+.alumnos-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header del módulo */
+.alumnos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: white;
+    margin-bottom: 0;
+}
+
+.alumnos-title-section h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.alumnos-title-section p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+/* Botones del header */
+.alumnos-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Contenedor de la tabla */
+.alumnos-table-container {
+    background-color: lightcyan;
+    overflow-x: auto;
+}

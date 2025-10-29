@@ -1,0 +1,33 @@
+/* Estilos para el componente Dashboard */
+
+.dashboard-container-main {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6f5fd;
+}
+
+.dashboard-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f6f5fd;
+}
+
+.dashboard-main-content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.dashboard-main-content h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.dashboard-main-content p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}

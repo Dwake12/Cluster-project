@@ -1,0 +1,106 @@
+
+/* Contenedor principal del header */
+.header-main-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+/* Contenedor de la barra de búsqueda */
+.header-bar-search-container {
+    flex: 1;
+    max-width: 500px;
+    margin-right: 30px;
+}
+
+/* Formulario de búsqueda */
+.search-form {
+    width: 100%;
+}
+
+/* Contenedor del input de búsqueda */
+.search-input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    border: 2px solid #e1e5e9;
+    border-radius: 25px;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+.search-input-container.focused {
+    border-color: #242b78;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(36, 43, 120, 0.1);
+}
+
+/* Input de búsqueda */
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #333;
+    padding: 5px 10px;
+}
+
+.search-input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* Botón de búsqueda */
+.search-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #666;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-button:hover {
+    background: rgba(36, 43, 120, 0.1);
+    color: #242b78;
+}
+
+/* Contenedor del usuario */
+.header-user-login-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 15px;
+    background: #f8f9fa;
+    border-radius: 25px;
+    border: 1px solid #e1e5e9;
+    transition: all 0.3s ease;
+}
+
+.header-user-login-container:hover {
+    background: #e9ecef;
+}
+
+/* Imagen del usuario */
+.header-user-img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Nombre del usuario */
+.header-user-login-container span {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}

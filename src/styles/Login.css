@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Contenedor principal */
+.lg-container-main {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Panel izquierdo - Banner con imagen de fondo */
+.lg-banner-container {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Imagen de fondo */
+.lg-banner-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    
+}
+
+/* Panel derecho - Formulario */
+.lg-inputs-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 200px;
+}
+
+.lg-welcome-text-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.lg-main-text {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.lg-extra-text {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Formulario */
+.lg-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.lg-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.lg-form-group label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.lg-form-group input {
+    padding: 15px 25px;
+    border: 2px solid #e1e5e9;
+    border-radius: 25px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.lg-form-group input:focus {
+    outline: none;
+    border-color: #242b78;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.lg-form-group input::placeholder {
+    color: #999;
+}

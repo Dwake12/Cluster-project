@@ -1,0 +1,80 @@
+/* Estilos para el componente LateralBarDashboard */
+*{
+    color: black;
+}
+.lateral-bar-dashboard-main-container {
+    min-height: 100vh;
+    width: 230px;
+    padding: 25px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.lateral-bar-dashboard-options-container {
+    list-style: none;
+}
+
+.lateral-bar-dashboard-icon{
+    margin-bottom: 50px;
+}
+
+.lateral-bar-dashboard-link {
+    color: black;
+    padding: 10px 5px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    background: none;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.lateral-bar-dashboard-link.active {
+    background: rgba(36, 43, 120, 0.1);
+    color: #242b78;
+    font-weight: 600;
+}
+
+.lateral-bar-dashboard-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilos para los iconos */
+.lateral-bar-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Estilos para el botón de logout */
+.logout-button {
+    background: none;
+    border: none;
+    color: black;
+    padding: 10px 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.lateral-bar-dashboard-on-logout-button{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: auto;
+}
